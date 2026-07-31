@@ -473,7 +473,7 @@
 
     <!-- Screenshot -->
     <div class="shot">
-        <img src="home.png" alt="Mini AA">
+        <img src="screenshots/home.png" alt="Mini AA">
     </div>
 
     <!-- Support -->
@@ -502,33 +502,54 @@
         <img src="screenshots/trips.png" alt="Mini AA Trips">
     </div>
 
-        <div class="gallery">
-            <div class="gallery-item"><img src="screenshots/screen1.png" alt="Settings"></div>
-            <div class="gallery-item"><img src="screenshots/screen2.png" alt="App drawer"></div>
-            <div class="gallery-item"><img src="screenshots/screen3.png" alt="App embedding"></div>
-            <div class="gallery-item"><img src="screenshots/screen4.png" alt="Speed and trip summary"></div>
-        </div>
     </div>
 
     <!-- Download -->
     <div id="download" class="downloads">
         <a href="https://github.com/zhuwubx-blip/mini-aa/releases/latest/download/mini-aa-app-system-release.apk" class="dl-card" onclick="gtag('event','download',{event_category:'apk',event_label:'system'})">
-            <div class="dl-label">Full</div>
+            <div class="dl-label">Free</div>
             <h3>System Build</h3>
-            <p>AOSP-signed. PIP / app embedding. For Chinese head units.</p>
+            <p>AOSP-signed. PIP / app embedding. For Chinese head units with AOSP platform keys.</p>
             <span class="dl-arrow">Download &darr;</span>
         </a>
-        <a href="https://github.com/zhuwubx-blip/mini-aa/releases/latest/download/mini-aa-app-standard-release.apk" class="dl-card" onclick="gtag('event','download',{event_category:'apk',event_label:'standard'})">
-            <div class="dl-label">Universal</div>
-            <h3>Standard Build</h3>
-            <p>Any Android 10+ device. All features except PIP.</p>
-            <span class="dl-arrow">Download &darr;</span>
+        <a href="https://play.google.com/store/apps/details?id=com.miniaa.launcher.pro&pcampaignid=web_share" class="dl-card" onclick="gtag('event','download',{event_category:'playstore',event_label:'pro'})">
+            <div class="dl-label">Pro</div>
+            <h3>Mini AA Pro</h3>
+            <p>Google Play. Works on any Android 8+ device. Offline navigation, dark maps, premium themes &amp; more.</p>
+            <span class="dl-arrow">Get on Play Store &rarr;</span>
         </a>
+    </div>
+
+    <!-- Mini AA Pro -->
+    <div style="border: 2px solid #FF8C00; border-radius: 12px; padding: 24px; margin-bottom: 40px;">
+        <h3 style="font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #FF8C00; margin-bottom: 12px;">Mini AA Pro</h3>
+        <p style="font-size: 15px; color: #888; margin-bottom: 8px;">Offline navigation, dark maps, premium themes, RHD layout, trip recording, and automatic Play Store updates. <strong>Android 8+</strong> — works on any head unit, tablet, or phone. No AOSP keys needed.</p>
+        <p style="font-size: 14px; color: #888; margin-bottom: 16px;"><strong style="color: #FF8C00;">Offline maps:</strong> if your region isn't available yet, tap "Request" in the app and it will be added. The app auto-detects your location and lets you request with one tap.</p>
+        <a href="https://play.google.com/store/apps/details?id=com.miniaa.launcher.pro&pcampaignid=web_share" class="donate-btn" style="display: inline-block;" onclick="gtag('event','click',{event_category:'pro',event_label:'cta'})">Get it on Google Play &rarr;</a>
     </div>
 
     <!-- What's New -->
     <div class="section">
-        <h3>What's New — v0.3.0</h3>
+        <h3>What's New — v0.4.0</h3>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>LHD / RHD layout</strong> — switch between left-hand and right-hand drive in Settings &rarr; Layout. Swaps media and PIP panel positions with consistent panel gaps</div></div>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>Ring progress on status bar</strong> — new progress style wraps around album art instead of a linear bar. Configurable in Settings &rarr; Status Bar &rarr; Progress Style. Supports drag-to-scrub along the ring</div></div>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>Status bar media player redesign</strong> — map view respects speed bar / media bar choice. Speed bar + mini player with ring progress when speed bar is selected. Full player text layout adapts when "up next" is unavailable</div></div>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>Trip summary on status bar</strong> — shows last trip stats (distance, duration, avg/max speed) when stationary. Hidden in map view where media bar takes priority</div></div>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>Idle animation</strong> — colorful drifting particles when stationary with no trip data. Toggleable in settings</div></div>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>App search &amp; sort</strong> — search bar in the app drawer filters apps in real-time. A-Z / Z-A sort toggle cycles through alphabetical ordering</div></div>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>Weather caching</strong> — weather data persists across app restarts via SharedPreferences. Shows cached data on cold start, silently falls back to cache when API fails</div></div>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>Haptic feedback &amp; touch sounds</strong> — every interactive control now plays touch sound and haptic feedback. Audio uses navigation guidance stream for reliable playback on head units</div></div>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>Background pattern</strong> — new static pattern image option alongside solid background colors</div></div>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>PIP recovery after long idle</strong> — fixes the long-standing issue where embedded apps stopped responding after parking for a full day. Clears stale cached reflection methods, adds surface liveness checks, and auto-restarts activity when binders are dead</div></div>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>Faster PIP retry</strong> — simplified from 5-attempt tier system to 2 quick attempts then immediate Activity restart. No more waiting 6+ seconds on dead instances</div></div>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>Default album art</strong> — custom "Broken" album cover shown when no album art is available across all players (split view, mini, full)</div></div>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>Progress sync fix</strong> — media progress bar no longer jumps when switching between split and map view. Uses estimated position from lastPositionUpdateTime</div></div>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>Bug fixes</strong> — share logs crash (FileProvider authority mismatch), update checker error handling, stepper alignment, clock font weight, panel spacing consistency</div></div>
+    </div>
+
+    <!-- v0.3.0 -->
+    <div class="section">
+        <h3>v0.3.0</h3>
         <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>Show/hide status bar</strong> — toggle in settings to hide the bottom bar and maximize screen space, with time and app drawer on the nav rail</div></div>
         <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>M3 Expressive UI</strong> — accent color themes (Orange, Lime, Tomato, Butter, Wasabi, Amber, Tangerine) with dynamic theming across all components</div></div>
         <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>In-app update checker</strong> — automatically checks GitHub for new releases, shows update card in settings with one-tap download</div></div>
@@ -577,8 +598,8 @@
             <thead>
                 <tr>
                     <th>Android Version</th>
-                    <th>System Build</th>
-                    <th>Standard Build</th>
+                    <th>System Build (Free)</th>
+                    <th>Mini AA Pro (Play Store)</th>
                 </tr>
             </thead>
             <tbody>
@@ -588,7 +609,7 @@
                 <tr><td>Android 13+ (API 33+)</td><td class="unk">Varies by device</td><td class="yes">Full support</td></tr>
             </tbody>
         </table>
-        <p class="compat-note">System build requires AOSP platform keys (most Chinese head units). Standard build works on any device but without PIP app embedding.</p>
+        <p class="compat-note">System build requires AOSP platform keys (most Chinese head units) and includes PIP app embedding. <a href="https://play.google.com/store/apps/details?id=com.miniaa.launcher.pro&pcampaignid=web_share">Mini AA Pro</a> works on any device and adds offline navigation, dark maps, and premium features.</p>
     </div>
 
     <!-- Setup -->
@@ -603,8 +624,9 @@
     <!-- Troubleshooting -->
     <div class="section">
         <h3>Troubleshooting</h3>
-        <div class="err"><code>INSTALL_FAILED_SHARED_USER_INCOMPATIBLE</code><span>Use the Standard version — your device has custom keys</span></div>
+        <div class="err"><code>INSTALL_FAILED_SHARED_USER_INCOMPATIBLE</code><span>Your device uses custom platform keys. Get <a href="https://play.google.com/store/apps/details?id=com.miniaa.launcher.pro&pcampaignid=web_share">Mini AA Pro</a> from the Play Store instead</span></div>
         <div class="err"><code>INSTALL_FAILED_UID_CHANGED</code><span>Uninstall existing version first</span></div>
+        <div class="err"><code>Duplicate package / conflicting package</code><span>Uninstall the other build first — System and Pro use different package names and signing keys</span></div>
         <div class="err"><code>No media controls</code><span>Enable Mini AA in Settings &rarr; Notification Access</span></div>
         <div class="err"><code>Speed when stationary</code><span>Increase threshold in Settings &rarr; Speed Filter</span></div>
     </div>
