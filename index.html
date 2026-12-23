@@ -506,10 +506,16 @@
 
     <!-- Download -->
     <div id="download" class="downloads">
-        <a href="https://github.com/zhuwubx-blip/mini-aa/releases/latest/download/mini-aa-app-system-release.apk" class="dl-card" onclick="gtag('event','download',{event_category:'apk',event_label:'system'})">
+        <a href="https://github.com/zhuwubx-blip/mini-aa/releases/latest/download/mini-aa-system-v2.0.0.apk" class="dl-card" onclick="gtag('event','download',{event_category:'apk',event_label:'system'})">
             <div class="dl-label">Free</div>
             <h3>System Build</h3>
             <p>AOSP-signed. PIP / app embedding. For Chinese head units with AOSP platform keys.</p>
+            <span class="dl-arrow">Download &darr;</span>
+        </a>
+        <a href="https://github.com/zhuwubx-blip/mini-aa/releases/latest/download/mini-aa-standard-v2.0.0.apk" class="dl-card" onclick="gtag('event','download',{event_category:'apk',event_label:'standard'})">
+            <div class="dl-label">Free</div>
+            <h3>Standard Build</h3>
+            <p>Sideload on any Android 10+ device. No AOSP keys needed. No app embedding.</p>
             <span class="dl-arrow">Download &darr;</span>
         </a>
         <a href="https://play.google.com/store/apps/details?id=com.miniaa.launcher.pro&pcampaignid=web_share" class="dl-card" onclick="gtag('event','download',{event_category:'playstore',event_label:'pro'})">
@@ -530,7 +536,23 @@
 
     <!-- What's New -->
     <div class="section">
-        <h3>What's New — v0.4.0</h3>
+        <h3>What's New — v2.0.0</h3>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>Material M3 Expressive</strong> — full redesign with spring animations, morphing shapes, accent-derived colors, and expressive progress indicators across every component</div></div>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>Dark / Light / Auto / Scheduled themes</strong> — dim light theme optimized for in-car use, auto follows system, schedule lets you pick day/night hours</div></div>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>New slot architecture</strong> — faster panel transitions, lower memory footprint, state preserved across show/dismiss cycles</div></div>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>Two font choices</strong> — Outfit or Google Sans, respected across all screens (settings, app grid, trip history, status bar)</div></div>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>UI scaling</strong> — Compose-based density scaling that doesn't restart your launcher</div></div>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>10 app drawer button styles</strong> — Classic, Pill, Ring, Cross, Wave, Diamond, Dash, Tri, Hex, Stack with accent-aware coloring</div></div>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>Redesigned network status card</strong> — accent-tinted pill with Canvas-drawn icons for GPS, cellular, WiFi, and Bluetooth (custom rune glyph with device type icons)</div></div>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>Status bar media + weather</strong> — collapsing media pill (Full &rarr; Compact &rarr; ArtOnly), disc/ring/linear album art styles, vinyl spin, vector Google Weather icons, hide weather in split view</div></div>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>Custom accent colors</strong> — 7 presets + hue spectrum slider for any color you want</div></div>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>Vector weather icons</strong> — replaced pixelated 192px PNGs with crisp Google Weather SVG-based vector drawables</div></div>
+        <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>Bug fixes</strong> — temperature unit decoupled from speed unit, album art style switching fix, weather icon clipping fix, removed broken settings (show mic, show location, useImperial)</div></div>
+    </div>
+
+    <!-- v0.4.0 -->
+    <div class="section">
+        <h3>v0.4.0</h3>
         <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>LHD / RHD layout</strong> — switch between left-hand and right-hand drive in Settings &rarr; Layout. Swaps media and PIP panel positions with consistent panel gaps</div></div>
         <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>Ring progress on status bar</strong> — new progress style wraps around album art instead of a linear bar. Configurable in Settings &rarr; Status Bar &rarr; Progress Style. Supports drag-to-scrub along the ring</div></div>
         <div class="feat"><div class="feat-dot"></div><div class="feat-text"><strong>Status bar media player redesign</strong> — map view respects speed bar / media bar choice. Speed bar + mini player with ring progress when speed bar is selected. Full player text layout adapts when "up next" is unavailable</div></div>
